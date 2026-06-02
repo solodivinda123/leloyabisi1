@@ -1,0 +1,6 @@
+{
+  "name": "LELO YA BISO",
+  "description": "Site officiel de l'association d'éducation citoyenne, d'encadrement par le sport et de promotion des talents culturels et entrepreneuriaux de la jeunesse congolaise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
